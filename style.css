@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+     background:linear-gradient(to left,rgb(118, 204, 223),rgb(210, 106, 42));
+    height: 100vh;
+    width: 100%;
+}
+.container{
+   
+    display: flex;
+    justify-content: space-around;
+}
+.right{
+    /* background-color: red; */
+    height: 8vh;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    font-size: 45px;
+    font-weight: 600;
+    color: rgb(62, 53, 44);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 6px 0px;
+}
+
+.left{
+    /* background-color: red; */
+    height: 8vh;
+    width: 35%;
+    padding: 6px 5px;
+}
+.leftn{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    padding: 12px 0px;
+}
+.l-n{
+    text-decoration: none;
+    font-size: 19px;
+    color: rgb(59, 57, 75);
+    font-weight:600;
+    font-family:Arial, Helvetica, sans-serif;
+    transition: all 0.3s;
+}
+.l-n:hover{
+    cursor: pointer;
+    color:rgb(98, 94, 121);
+    font-size:17px ;
+}
+.maincontainer{
+    height: 80vh;
+    /* background-color: rgb(96, 92, 101); */
+    width: 100%;
+    margin: 9px 0px;
+    display: flex;
+    justify-content: space-around;
+}
+.main-left{
+    /* background-color: red; */
+    width: 40%;
+}
+.main-h1{
+    margin: 99px 0px 0px 16px ;
+  font-size: 60px;
+  color: rgb(29, 20, 24);
+
+}
+.main-h2{
+    margin: 0px 0px 0px 160px ;
+  font-size: 60px;
+  color: rgba(230, 230, 230, 0.629);
+}
+.hr{
+    height: 2px;
+    background:linear-gradient(to left,rgb(210, 106, 42)30%,rgb(118, 204, 223));
+    width: 50%;
+   width: 69%;
+  margin: 11px 52px;
+}
+.para{
+    padding: 15px ;
+    font-family:initial;
+    text-align: justify;
+    font-size: 16px;
+    color: rgb(70, 16, 28);
+    
+}
+.main-right{
+    background-color: red;
+    width: 40%;
+}
